@@ -1,1 +1,1 @@
-Welcome to the photo-gallery wiki!
+# Welcome to the wiki of my first Angular app!
