@@ -1,5 +1,3 @@
-# Welcome to the wiki of my first Angular app!
-
 ## Small remark about technologies.
 _I was using node `v8.3.0` while develop and didn't test it in other version, so, please, prefer this version as well_
 
