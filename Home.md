@@ -1,2 +1,2 @@
 # Welcome to the wiki of my first Angular app!
-![angular](https://www.google.com.ua/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiF1euhrdrVAhWmCpoKHeN0BJ8QjRwIBw&url=https%3A%2F%2Fgithub.com%2Fangular&psig=AFQjCNHvCYFg9HeknJb5FUHMMHJLZutTDQ&ust=1502924785866850)
+![angular](https://avatars0.githubusercontent.com/u/139426)
